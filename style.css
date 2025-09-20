@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+.page {
+    min-height: 100svh;
+    background-image: linear-gradient(45deg, purple, teal);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box {
+    width: 450px;
+    background-color: dodgerblue;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+.hello {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background-color: lime;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    scale: 0.5;
+    rotate: -270deg;
+    opacity: 0;
+    transition: 0.3s all linear;
+    border-radius: 20px;
+}
+.box:hover .hello {
+    scale: 1;
+    rotate: 0deg;
+    opacity: 1;
+}
